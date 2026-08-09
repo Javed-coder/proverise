@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-ink: #0a0a0f;
+  --color-ink-soft: #6b6b76;
+  --color-paper: #fafafa;
+  --color-line: #e8e8ec;
+
+  --color-brand: #5b3df5;
+  --color-brand-dark: #4527d1;
+  --color-brand-light: #ede9fe;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
