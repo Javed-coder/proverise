@@ -3,7 +3,7 @@ export default function Hero() {
     <section id="top" className="mx-auto max-w-6xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
       <div className="mx-auto max-w-3xl text-center">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-sm text-ink-soft">
-          <span className="h-1.5 w-1.5 rounded-full bg-brand" />
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           Now booking new clients
         </div>
 

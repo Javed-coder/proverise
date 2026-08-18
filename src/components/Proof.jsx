@@ -1,3 +1,13 @@
+import gbpPerformance from "../assets/gbp-performance.png";
+
+// Figures read straight off the Business Profile dashboard, Mar–Aug 2026.
+const metrics = [
+  { label: "Profile views", value: "404" },
+  { label: "Search appearances", value: "53" },
+  { label: "Top search term", value: "“crystal clear”" },
+  { label: "Found on mobile", value: "38%" },
+];
+
 export default function Proof() {
   return (
     <section id="proof" className="py-24">
@@ -21,7 +31,7 @@ export default function Proof() {
               building a website, I understand the business behind it.
             </p>
             <a
-              href="https://www.google.com/maps"
+              href="https://share.google/BnPNkAP9tRkcLFIIP"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-ink underline decoration-line underline-offset-4 hover:decoration-brand"
@@ -37,25 +47,50 @@ export default function Proof() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-ink">Window Cleaning Business</p>
-                <p className="text-xs text-ink-soft">Google Business Profile · Founder-operated</p>
+                <p className="text-xs text-ink-soft">Google Business Profile · Mar–Aug 2026</p>
               </div>
             </div>
-            <div className="mt-6 space-y-3 text-sm text-ink-soft">
-              <div className="flex items-center justify-between border-b border-line pb-3">
-                <span>Built & managed by</span>
-                <span className="font-medium text-ink">Me, solo</span>
-              </div>
-              <div className="flex items-center justify-between border-b border-line pb-3">
-                <span>Found through</span>
-                <span className="font-medium text-ink">Google Maps search</span>
-              </div>
-              <div className="flex items-center justify-between">
-                <span>Lesson learned</span>
-                <span className="font-medium text-ink">Visibility = customers</span>
-              </div>
-            </div>
+            <dl className="mt-6 space-y-3 text-sm text-ink-soft">
+              {metrics.map((metric, i) => (
+                <div
+                  key={metric.label}
+                  className={`flex items-center justify-between ${
+                    i < metrics.length - 1 ? "border-b border-line pb-3" : ""
+                  }`}
+                >
+                  <dt>{metric.label}</dt>
+                  <dd className="font-medium text-ink">{metric.value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
+
+        <figure className="mt-16">
+          <div className="overflow-hidden rounded-2xl border border-line bg-ink p-2">
+            <img
+              src={gbpPerformance}
+              width={1478}
+              height={1110}
+              loading="lazy"
+              alt="Google Business Profile performance dashboard for the window cleaning business, March to August 2026: 404 people viewed the profile and 53 searches surfaced it, with 'crystal clear' the top search term."
+              className="w-full rounded-xl [mask-image:linear-gradient(to_bottom,black_84%,transparent)]"
+            />
+          </div>
+          <figcaption className="mt-4 flex items-center justify-center gap-2 text-xs text-ink-soft">
+            <svg viewBox="0 0 16 16" aria-hidden="true" className="h-3.5 w-3.5 shrink-0">
+              <path
+                d="M3.5 8.5 L6.5 11.5 L12.5 4.5"
+                fill="none"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="stroke-accent"
+              />
+            </svg>
+            Unedited dashboard from my own Google Business Profile, Mar–Aug 2026.
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

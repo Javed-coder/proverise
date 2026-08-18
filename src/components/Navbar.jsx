@@ -1,3 +1,5 @@
+import Logo from "./Logo";
+
 export default function Navbar() {
   const links = [
     { label: "Services", href: "#services" },
@@ -9,8 +11,8 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-line/80 bg-paper/80 backdrop-blur-md">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="#top" className="text-lg font-semibold tracking-tight text-ink">
-          Prove<span className="text-brand">rise</span>
+        <a href="#top" aria-label="Proverise — home">
+          <Logo className="text-lg" />
         </a>
 
         <ul className="hidden items-center gap-8 md:flex">

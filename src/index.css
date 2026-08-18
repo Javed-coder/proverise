@@ -2,15 +2,26 @@
 
 @theme {
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Poppins 500 is the wordmark face in the logo kit. */
+  --font-display: "Poppins", var(--font-sans);
 
-  --color-ink: #0a0a0f;
-  --color-ink-soft: #6b6b76;
-  --color-paper: #fafafa;
-  --color-line: #e8e8ec;
+  /* Ink Navy — primary. Headings, body copy, dark surfaces. */
+  --color-ink: #10193a;
+  --color-ink-soft: #5a6280;
+  --color-line: #e4e7f0;
 
-  --color-brand: #5b3df5;
-  --color-brand-dark: #4527d1;
-  --color-brand-light: #ede9fe;
+  /* White is the ground; paper is a barely-tinted white so sections can band. */
+  --color-paper: #f7f8fc;
+
+  /* Indigo — action. Links, buttons, highlights. */
+  --color-brand: #3a44e0;
+  --color-brand-dark: #2b34bc;
+  --color-brand-light: #eef0fe;
+
+  /* Mint — accent, garnish only. Never text on white (2.1:1);
+     use accent-bright on navy, where it clears 10:1. */
+  --color-accent: #2ec98f;
+  --color-accent-bright: #35e2a2;
 }
 
 html {

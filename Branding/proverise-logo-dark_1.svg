@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 220" width="736" height="220">
+  <g transform="translate(20,18) scale(0.36)">
+    <path d="M 447.3 197.5 A 200 200 0 1 1 346.8 77.8"
+          fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+    <path d="M150 272 L232 352 L330 228" fill="none" stroke="#FFFFFF"
+          stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M330 228 L406 132" fill="none" stroke="#35E2A2"
+          stroke-width="42" stroke-linecap="round"/>
+    <circle cx="436" cy="94" r="16" fill="#35E2A2"/>
+  </g>
+  <text x="240" y="146" font-family="Poppins" font-weight="500" font-size="104"
+        letter-spacing="-1.5" fill="#FFFFFF">Prove<tspan fill="#35E2A2">rise</tspan></text>
+</svg>

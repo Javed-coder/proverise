@@ -1,0 +1,14 @@
+Your Proverise brand palette (from the v2 logo kit) is four colors:
+
+Ink Navy — 
+#10193A — your primary color. It's the seal, the checkmark, and the "Prove" in the wordmark. Use it for headings, body text on documents, and dark backgrounds.
+
+Indigo — 
+#3A44E0 — your action color. It's the rising stroke and "rise" in the wordmark. Use it for links, buttons, and highlights.
+
+Mint — 
+#2EC98F — your accent, used sparingly (it's just the dot on the mark). Good for success states, small highlights, one detail per page. On dark backgrounds the kit uses a brighter mint, 
+#35E2A2, so it pops against navy.
+
+White — 
+#FFFFFF — backgrounds, and the mark/wordmark when on dark navy.
