@@ -30,7 +30,7 @@ export default function Contact() {
                 name="name"
                 type="text"
                 required
-                className="w-full rounded-lg border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
+                className="w-full rounded-lg border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
               />
             </div>
             <div>
@@ -41,7 +41,7 @@ export default function Contact() {
                 id="business"
                 name="business"
                 type="text"
-                className="w-full rounded-lg border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
+                className="w-full rounded-lg border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
               />
             </div>
           </div>
@@ -55,7 +55,7 @@ export default function Contact() {
               name="email"
               type="email"
               required
-              className="w-full rounded-lg border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
+              className="w-full rounded-lg border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
             />
           </div>
 
@@ -68,13 +68,13 @@ export default function Contact() {
               name="message"
               rows={4}
               required
-              className="w-full resize-none rounded-lg border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
+              className="w-full resize-none rounded-lg border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-brand"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full rounded-full bg-brand px-7 py-3.5 text-sm font-medium text-white transition-colors hover:bg-brand-dark"
+            className="w-full rounded-full bg-brand px-7 py-3.5 text-sm font-medium text-on-brand transition-colors hover:bg-brand-hover"
           >
             Send message
           </button>

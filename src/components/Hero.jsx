@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <section id="top" className="mx-auto max-w-6xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
       <div className="mx-auto max-w-3xl text-center">
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-sm text-ink-soft">
+        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-1.5 text-sm text-ink-soft">
           <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           Now booking new clients
         </div>
@@ -21,7 +21,7 @@ export default function Hero() {
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href="#contact"
-            className="w-full rounded-full bg-brand px-7 py-3.5 text-center text-sm font-medium text-white transition-colors hover:bg-brand-dark sm:w-auto"
+            className="w-full rounded-full bg-brand px-7 py-3.5 text-center text-sm font-medium text-on-brand transition-colors hover:bg-brand-hover sm:w-auto"
           >
             Start your project
           </a>

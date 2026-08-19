@@ -1,4 +1,5 @@
 import Logo from "./Logo";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   const links = [
@@ -28,12 +29,15 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <a
-          href="#contact"
-          className="rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand"
-        >
-          Get in touch
-        </a>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <a
+            href="#contact"
+            className="rounded-full bg-solid px-5 py-2.5 text-sm font-medium text-on-solid transition-colors hover:bg-brand hover:text-on-brand"
+          >
+            Get in touch
+          </a>
+        </div>
       </nav>
     </header>
   );

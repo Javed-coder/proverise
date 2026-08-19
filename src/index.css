@@ -5,23 +5,81 @@
   /* Poppins 500 is the wordmark face in the logo kit. */
   --font-display: "Poppins", var(--font-sans);
 
-  /* Ink Navy — primary. Headings, body copy, dark surfaces. */
-  --color-ink: #10193a;
-  --color-ink-soft: #5a6280;
+  /* Light is the default set. Every value here is re-declared under .dark
+     below — Tailwind utilities compile to var() references, so flipping the
+     variables re-themes the site without a single dark: variant. */
+
+  /* Surfaces */
+  --color-paper: #f7f8fc; /* page ground */
+  --color-surface: #ffffff; /* cards, banded sections */
+  --color-band: #10193a; /* footer band */
+  --color-navy: #10193a; /* constant navy — frames dark imagery in both themes */
   --color-line: #e4e7f0;
 
-  /* White is the ground; paper is a barely-tinted white so sections can band. */
-  --color-paper: #f7f8fc;
+  /* Text — Ink Navy on light, white on dark */
+  --color-ink: #10193a;
+  --color-ink-soft: #5a6280;
 
-  /* Indigo — action. Links, buttons, highlights. */
+  /* Indigo — action */
   --color-brand: #3a44e0;
-  --color-brand-dark: #2b34bc;
-  --color-brand-light: #eef0fe;
+  --color-brand-hover: #2b34bc;
+  --color-brand-wash: #eef0fe;
+  --color-on-brand: #ffffff;
 
-  /* Mint — accent, garnish only. Never text on white (2.1:1);
-     use accent-bright on navy, where it clears 10:1. */
+  /* Inverted high-contrast button (navy on light, white on dark) */
+  --color-solid: #10193a;
+  --color-on-solid: #ffffff;
+
+  /* Mint — garnish only. Never text on white (2.1:1). */
   --color-accent: #2ec98f;
   --color-accent-bright: #35e2a2;
+}
+
+/* Unlayered, so it outranks the :root block Tailwind emits for @theme. */
+.dark {
+  --color-paper: #0d1430;
+  --color-surface: #161f45;
+  --color-band: #161f45;
+  --color-line: #232d52;
+
+  --color-ink: #ffffff;
+  --color-ink-soft: #9aa3c0; /* 6.4:1 on surface */
+
+  /* #3A44E0 only reaches 2.5:1 on navy, so link/label indigo lifts to #7A84F0
+     (4.9:1). Filled buttons keep that lift and put navy text on top. */
+  --color-brand: #7a84f0;
+  --color-brand-hover: #99a0ff;
+  --color-brand-wash: #172046;
+  --color-on-brand: #10193a;
+
+  --color-solid: #ffffff;
+  --color-on-solid: #10193a;
+
+  --color-accent: #35e2a2; /* the kit's brighter mint, for dark grounds */
+}
+
+/* Logo lockup — navy/indigo/mint on light, white/mint on navy, per the kit.
+   .logo-on-dark forces the dark lockup on an always-navy surface. */
+:root {
+  --logo-seal: var(--color-navy);
+  --logo-rise: var(--color-brand);
+  --logo-dot: var(--color-accent);
+}
+
+.dark,
+.logo-on-dark {
+  --logo-seal: #ffffff;
+  --logo-rise: var(--color-accent-bright);
+  --logo-dot: var(--color-accent-bright);
+}
+
+/* Makes form controls, scrollbars and the caret follow the theme. */
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
 }
 
 html {

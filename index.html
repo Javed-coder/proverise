@@ -16,6 +16,19 @@
       content="Proverise builds fast, modern websites and local SEO for home-service and small businesses."
     />
     <title>Proverise — Websites & Local SEO for Service Businesses</title>
+
+    <!-- Runs before first paint so a dark-mode visitor never eats a white flash. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var dark = stored
+            ? stored === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

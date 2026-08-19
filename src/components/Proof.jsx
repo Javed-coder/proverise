@@ -40,9 +40,9 @@ export default function Proof() {
             </a>
           </div>
 
-          <div className="rounded-2xl border border-line bg-white p-8">
+          <div className="rounded-2xl border border-line bg-surface p-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-light text-brand font-semibold">
+              <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-wash text-brand font-semibold">
                 GB
               </div>
               <div>
@@ -67,7 +67,7 @@ export default function Proof() {
         </div>
 
         <figure className="mt-16">
-          <div className="overflow-hidden rounded-2xl border border-line bg-ink p-2">
+          <div className="overflow-hidden rounded-2xl border border-line bg-navy p-2">
             <img
               src={gbpPerformance}
               width={1478}

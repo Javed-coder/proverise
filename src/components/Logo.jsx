@@ -5,15 +5,19 @@
  * take theme colors and stay crisp at any size. The wordmark stays live text —
  * the kit's SVGs set font-family="Poppins", which an <img> would never resolve.
  *
+ * Colors come from --logo-* in index.css, so the lockup follows the theme.
+ * Pass onDark on a surface that stays navy in both themes (the footer band).
+ *
  * Scales off the root font-size, so `className="text-lg"` sizes mark and
  * wordmark together.
  */
-export default function Logo({ variant = "light", className = "" }) {
-  const dark = variant === "dark";
-  const seal = dark ? "stroke-white" : "stroke-ink";
-
+export default function Logo({ onDark = false, className = "" }) {
   return (
-    <span className={`inline-flex items-center gap-[0.4em] ${className}`}>
+    <span
+      className={`inline-flex items-center gap-[0.4em] ${
+        onDark ? "logo-on-dark" : ""
+      } ${className}`}
+    >
       <svg
         viewBox="0 0 512 512"
         aria-hidden="true"
@@ -24,7 +28,7 @@ export default function Logo({ variant = "light", className = "" }) {
           fill="none"
           strokeWidth="30"
           strokeLinecap="round"
-          className={seal}
+          className="stroke-[var(--logo-seal)]"
         />
         <path
           d="M150 272 L232 352 L330 228"
@@ -32,30 +36,20 @@ export default function Logo({ variant = "light", className = "" }) {
           strokeWidth="42"
           strokeLinecap="round"
           strokeLinejoin="round"
-          className={seal}
+          className="stroke-[var(--logo-seal)]"
         />
         <path
           d="M330 228 L406 132"
           fill="none"
           strokeWidth="42"
           strokeLinecap="round"
-          className={dark ? "stroke-accent-bright" : "stroke-brand"}
+          className="stroke-[var(--logo-rise)]"
         />
-        <circle
-          cx="436"
-          cy="94"
-          r="16"
-          className={dark ? "fill-accent-bright" : "fill-accent"}
-        />
+        <circle cx="436" cy="94" r="16" className="fill-[var(--logo-dot)]" />
       </svg>
 
-      <span
-        className={`font-display font-medium tracking-[-0.02em] ${
-          dark ? "text-white" : "text-ink"
-        }`}
-      >
-        Prove
-        <span className={dark ? "text-accent-bright" : "text-brand"}>rise</span>
+      <span className="font-display font-medium tracking-[-0.02em] text-[var(--logo-seal)]">
+        Prove<span className="text-[var(--logo-rise)]">rise</span>
       </span>
     </span>
   );
