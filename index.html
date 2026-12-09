@@ -1,25 +1,112 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#10193A" />
+    <link rel="canonical" href="https://proverise.ca/" />
+
+    <title>Web Design &amp; Local SEO in Ottawa | Proverise</title>
+    <meta
+      name="description"
+      content="Proverise builds fast websites and local SEO for Ottawa home-service and small businesses, so customers find you first on Google. Call 613-600-4850."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Proverise" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:url" content="https://proverise.ca/" />
+    <meta property="og:title" content="Web Design &amp; Local SEO in Ottawa | Proverise" />
+    <meta
+      property="og:description"
+      content="Fast websites and local SEO for Ottawa home-service and small businesses, so customers find you first on Google."
+    />
+    <meta property="og:image" content="https://proverise.ca/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Proverise — web design and local SEO in Ottawa" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500&display=swap"
       rel="stylesheet"
     />
-    <meta
-      name="description"
-      content="Proverise builds fast, modern websites and local SEO for home-service and small businesses."
-    />
-    <title>Proverise — Websites & Local SEO for Service Businesses</title>
+
+    <!--
+      Local business schema. Service-area business, so there is no street
+      address. Add the Google Business Profile URL to sameAs once the profile
+      is live — that link is what ties this page to the map listing.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "https://proverise.ca/#business",
+        "name": "Proverise",
+        "url": "https://proverise.ca/",
+        "description": "Web design and local SEO for home-service and small businesses in Ottawa, Ontario.",
+        "telephone": "+1-613-600-4850",
+        "email": "javed@proverise.ca",
+        "image": "https://proverise.ca/og-image.png",
+        "logo": "https://proverise.ca/favicon.svg",
+        "founder": { "@type": "Person", "name": "Javed Alimzai" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ottawa",
+          "addressRegion": "ON",
+          "addressCountry": "CA"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Ottawa" },
+          { "@type": "City", "name": "Kanata" },
+          { "@type": "City", "name": "Nepean" },
+          { "@type": "City", "name": "Barrhaven" },
+          { "@type": "City", "name": "Orléans" },
+          { "@type": "City", "name": "Gatineau" }
+        ],
+        "knowsLanguage": ["en-CA"],
+        "sameAs": [],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Web Development",
+                "description": "Fast, custom websites built to convert visitors into calls and bookings."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Local SEO",
+                "description": "Keyword and location targeting so Ottawa customers find you before your competitors."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Google Business Profile Optimization",
+                "description": "Profile setup, review strategy and map pack visibility."
+              }
+            }
+          ]
+        }
+      }
+    </script>
 
     <!-- Runs before first paint so a dark-mode visitor never eats a white flash. -->
     <script>
       (function () {
+        // Marks JS as live so the reveal styles can safely start hidden.
+        document.documentElement.classList.add("js");
         try {
           var stored = localStorage.getItem("theme");
           var dark = stored

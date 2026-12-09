@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 
 function getInitialTheme() {
+  // No window during the prerender pass; the inline script in index.html is
+  // what actually applies the theme on the client anyway.
+  if (typeof window === "undefined") return "light";
+
   const stored = localStorage.getItem("theme");
   if (stored === "dark" || stored === "light") return stored;
   return window.matchMedia("(prefers-color-scheme: dark)").matches

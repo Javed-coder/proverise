@@ -1,19 +1,22 @@
 import gbpPerformance from "../assets/gbp-performance.png";
+import CountUp from "./CountUp";
+import Reveal from "./Reveal";
 
 // Figures read straight off the Business Profile dashboard, Mar–Aug 2026.
+// `count` marks the ones worth animating; the rest render as written.
 const metrics = [
-  { label: "Profile views", value: "404" },
-  { label: "Search appearances", value: "53" },
+  { label: "Profile views", count: 404 },
+  { label: "Search appearances", count: 53 },
   { label: "Top search term", value: "“crystal clear”" },
-  { label: "Found on mobile", value: "38%" },
+  { label: "Found on mobile", count: 38, suffix: "%" },
 ];
 
 export default function Proof() {
   return (
-    <section id="proof" className="py-24">
+    <section id="proof" className="border-t border-line bg-surface py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="grid items-center gap-12 md:grid-cols-2">
-          <div>
+          <Reveal>
             <span className="text-sm font-medium text-brand">Why trust me</span>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-ink md:text-4xl">
               I've run a local
@@ -38,43 +41,59 @@ export default function Proof() {
             >
               View the Google Business Profile →
             </a>
-          </div>
+          </Reveal>
 
-          <div className="rounded-2xl border border-line bg-surface p-8">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-wash text-brand font-semibold">
-                GB
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-ink">Window Cleaning Business</p>
-                <p className="text-xs text-ink-soft">Google Business Profile · Mar–Aug 2026</p>
-              </div>
-            </div>
-            <dl className="mt-6 space-y-3 text-sm text-ink-soft">
-              {metrics.map((metric, i) => (
-                <div
-                  key={metric.label}
-                  className={`flex items-center justify-between ${
-                    i < metrics.length - 1 ? "border-b border-line pb-3" : ""
-                  }`}
-                >
-                  <dt>{metric.label}</dt>
-                  <dd className="font-medium text-ink">{metric.value}</dd>
+          <Reveal delay={120}>
+            <div className="rounded-2xl border border-line bg-surface p-8 shadow-card">
+              <div className="flex items-center gap-3">
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-wash text-brand font-semibold">
+                  GB
                 </div>
-              ))}
-            </dl>
-          </div>
+                <div>
+                  <p className="text-sm font-semibold text-ink">Window Cleaning Business</p>
+                  <p className="text-xs text-ink-soft">Google Business Profile · Mar–Aug 2026</p>
+                </div>
+              </div>
+              <dl className="mt-6 space-y-3 text-sm text-ink-soft">
+                {metrics.map((metric, i) => (
+                  <div
+                    key={metric.label}
+                    className={`flex items-center justify-between ${
+                      i < metrics.length - 1 ? "border-b border-line pb-3" : ""
+                    }`}
+                  >
+                    <dt>{metric.label}</dt>
+                    <dd className="font-medium text-ink">
+                      {metric.count != null ? (
+                        <CountUp to={metric.count} suffix={metric.suffix ?? ""} />
+                      ) : (
+                        metric.value
+                      )}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </Reveal>
         </div>
 
-        <figure className="mt-16">
-          <div className="overflow-hidden rounded-2xl border border-line bg-navy p-2">
+        <Reveal as="figure" className="mt-16">
+          <div className="overflow-hidden rounded-2xl border border-line bg-navy shadow-lift">
+            <div className="flex items-center gap-1.5 border-b border-white/10 px-4 py-3">
+              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
+              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
+              <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
+              <span className="ml-3 truncate text-[11px] text-white/40">
+                business.google.com — Performance
+              </span>
+            </div>
             <img
               src={gbpPerformance}
               width={1478}
               height={1110}
               loading="lazy"
               alt="Google Business Profile performance dashboard for the window cleaning business, March to August 2026: 404 people viewed the profile and 53 searches surfaced it, with 'crystal clear' the top search term."
-              className="w-full rounded-xl [mask-image:linear-gradient(to_bottom,black_84%,transparent)]"
+              className="w-full [mask-image:linear-gradient(to_bottom,black_84%,transparent)]"
             />
           </div>
           <figcaption className="mt-4 flex items-center justify-center gap-2 text-xs text-ink-soft">
@@ -90,7 +109,7 @@ export default function Proof() {
             </svg>
             Unedited dashboard from my own Google Business Profile, Mar–Aug 2026.
           </figcaption>
-        </figure>
+        </Reveal>
       </div>
     </section>
   );
