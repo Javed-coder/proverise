@@ -30,13 +30,6 @@ export default function Footer() {
             >
               613-600-4850
             </a>
-            <br />
-            <a
-              href="mailto:javed@proverise.ca"
-              className="transition-colors hover:text-accent-bright"
-            >
-              javed@proverise.ca
-            </a>
           </address>
         </div>
 
