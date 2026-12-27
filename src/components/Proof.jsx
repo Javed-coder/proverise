@@ -46,11 +46,23 @@ export default function Proof() {
           <Reveal delay={120}>
             <div className="rounded-2xl border border-line bg-surface p-8 shadow-card">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-wash text-brand font-semibold">
-                  GB
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-wash text-brand">
+                  <svg
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    className="h-5 w-5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <rect x="4.5" y="3.5" width="15" height="17" rx="1.5" />
+                    <path d="M12 3.5v17M4.5 12h15" />
+                  </svg>
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-ink">Window Cleaning Business</p>
+                  <p className="text-sm font-semibold text-ink">My window cleaning business</p>
                   <p className="text-xs text-ink-soft">Google Business Profile · Mar–Aug 2026</p>
                 </div>
               </div>

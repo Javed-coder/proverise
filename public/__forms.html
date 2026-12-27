@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Proverise forms</title>
+  </head>
+  <body>
+    <!--
+      Static copy of the contact form in src/components/Contact.jsx, so Netlify
+      finds and registers it at deploy time. Field names must match the
+      component exactly. The component POSTs here.
+    -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="hidden" name="subject" />
+      <input name="bot-field" />
+      <input type="text" name="name" />
+      <input type="text" name="business" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

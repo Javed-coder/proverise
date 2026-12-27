@@ -35,9 +35,10 @@ export default function Hero() {
         </h1>
 
         <p className="mx-auto mt-7 max-w-xl text-lg text-pretty text-ink-soft">
-          I build fast, modern websites and local SEO for Ottawa home-service
-          and small businesses — so when someone searches for you, they find
-          you first and trust you immediately.
+          I build fast websites and set up Google Business Profiles for Ottawa
+          contractors, plumbers, renovators and other trades, so when someone
+          searches for your service, they find you first and trust you right
+          away.
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">

@@ -4,6 +4,7 @@ import ThemeToggle from "./ThemeToggle";
 export default function Navbar() {
   const links = [
     { label: "Services", href: "#services" },
+    { label: "Starter package", href: "#starter" },
     { label: "Proof", href: "#proof" },
     { label: "Process", href: "#process" },
     { label: "Contact", href: "#contact" },
